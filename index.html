@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<title>Retro Racing</title>
+<link rel="stylesheet" href="./src/style.css" />
+</head>
+<body>
+  <div id="game-root"></div>
+
+  <div id="loading">
+    <div class="logo">RETRO RACING</div>
+    <div class="bar"><i id="load-bar"></i></div>
+    <div class="sub" id="load-sub">Booting engine…</div>
+  </div>
+
+  <div id="ui-root"></div>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+    }
+  }
+  </script>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "name": "retro-racing",
+  "version": "1.0.0",
+  "description": "Retro Racing — endless highway racer",
+  "type": "module",
+  "scripts": {
+    "start": "serve ."
+  }
+}
